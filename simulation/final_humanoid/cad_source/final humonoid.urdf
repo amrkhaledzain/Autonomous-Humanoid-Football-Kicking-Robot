@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="final humonoid">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="1.31328966597249 0.67840879353038 0.875190682604772"
+        rpy="0 0 0" />
+      <mass
+        value="0.154578230480562" />
+      <inertia
+        ixx="0.00014916300748811"
+        ixy="-2.16589920603699E-11"
+        ixz="1.39632254258742E-08"
+        iyy="6.66581988118912E-05"
+        iyz="3.60450613322611E-08"
+        izz="9.7867878346119E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="hip_R_Link">
+    <inertial>
+      <origin
+        xyz="0.0125029703029427 0.00891996914398607 -0.0115953188093544"
+        rpy="0 0 0" />
+      <mass
+        value="0.0830140073645717" />
+      <inertia
+        ixx="4.60751951403998E-05"
+        ixy="-5.05406065438376E-09"
+        ixz="-1.08294950056078E-11"
+        iyy="1.58193185221849E-05"
+        iyz="1.44500721451442E-07"
+        izz="3.9529262082639E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_R_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hip_R_joint"
+    type="fixed">
+    <origin
+      xyz="1.31172594814349 -0.830477577372031 0.643414888027262"
+      rpy="1.5707963267949 1.5707963267949 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="hip_R_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="hip_knee_R_Link">
+    <inertial>
+      <origin
+        xyz="1.41580767256706 0.661505482732877 0.151737607927387"
+        rpy="0 0 0" />
+      <mass
+        value="0.0760443060177904" />
+      <inertia
+        ixx="3.74109249181854E-05"
+        ixy="4.06926805085769E-06"
+        ixz="5.88005437634152E-06"
+        iyy="4.85009990268969E-05"
+        iyz="-1.37052617510829E-06"
+        izz="3.73093423377056E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_knee_R_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_knee_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hip_knee_R_joint"
+    type="fixed">
+    <origin
+      xyz="-0.136499999999809 -0.650053599992072 1.34465846424261"
+      rpy="1.570796326794 1.56891756008544 1.5707963267949" />
+    <parent
+      link="hip_R_Link" />
+    <child
+      link="hip_knee_R_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="knee_R_Link">
+    <inertial>
+      <origin
+        xyz="1.41526125071024 0.661505482669519 0.15173760787152"
+        rpy="0 0 0" />
+      <mass
+        value="0.0760443057301077" />
+      <inertia
+        ixx="3.74109248257352E-05"
+        ixy="4.06926803381354E-06"
+        ixz="5.88005433120984E-06"
+        iyy="4.85009989198098E-05"
+        iyz="-1.37052614690178E-06"
+        izz="3.73093423181315E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/knee_R_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/knee_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="knee_R_joint"
+    type="fixed">
+    <origin
+      xyz="0.059999999999981 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="hip_knee_R_Link" />
+    <child
+      link="knee_R_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="ankle1_R_Link">
+    <inertial>
+      <origin
+        xyz="0.00807169848577827 0.0319070872718866 0.00758824991824814"
+        rpy="0 0 0" />
+      <mass
+        value="0.0503134453023548" />
+      <inertia
+        ixx="2.15803839244248E-05"
+        ixy="-1.88811141239222E-13"
+        ixz="-6.98139350002554E-09"
+        iyy="1.09665198441789E-05"
+        iyz="-7.52985441098955E-07"
+        izz="1.84426755180664E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankle1_R_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankle1_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ankle1_R_joint"
+    type="fixed">
+    <origin
+      xyz="1.47591699613349 0.676088542049386 0.118000000000451"
+      rpy="1.5707963267949 0 -1.57079632701247" />
+    <parent
+      link="knee_R_Link" />
+    <child
+      link="ankle1_R_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="ankle2_R_link">
+    <inertial>
+      <origin
+        xyz="-0.00880599669414206 8.29025736948097E-12 -0.0244319250359978"
+        rpy="0 0 0" />
+      <mass
+        value="0.050624562378844" />
+      <inertia
+        ixx="1.24607921805272E-05"
+        ixy="1.66064605512956E-16"
+        ixz="-4.88400260666752E-07"
+        iyy="4.79417411214517E-05"
+        iyz="-2.50893304829345E-15"
+        izz="5.53316361568865E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankle2_R_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankle2_R_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ankle2_R_joint"
+    type="continuous">
+    <origin
+      xyz="0 0.0285000000000095 -0.0176500167770948"
+      rpy="0 0 3.14159265358979" />
+    <parent
+      link="ankle1_R_Link" />
+    <child
+      link="ankle2_R_link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link
+    name="hip_L_link">
+    <inertial>
+      <origin
+        xyz="0.00769290923112775 0.00906089490446194 -0.0113315778905113"
+        rpy="0 0 0" />
+      <mass
+        value="0.0837065453569623" />
+      <inertia
+        ixx="4.60915224596349E-05"
+        ixy="5.05406065084113E-09"
+        ixz="-1.08294950180415E-11"
+        iyy="1.58506031076845E-05"
+        iyz="1.90130020066527E-07"
+        izz="3.95455894018738E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_L_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_L_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hip_L_joint"
+    type="fixed">
+    <origin
+      xyz="1.31172594814348 -0.830477577372031 0.733414888027303"
+      rpy="1.5707963267949 1.5707963267949 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="hip_L_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="hip_knee_L_Link">
+    <inertial>
+      <origin
+        xyz="1.35529149121084 0.661543605062921 0.0643295628526446"
+        rpy="0 0 0" />
+      <mass
+        value="0.0752024881889397" />
+      <inertia
+        ixx="3.71111058599713E-05"
+        ixy="4.0818890878856E-06"
+        ixz="-5.99352057304388E-06"
+        iyy="4.82804513346994E-05"
+        iyz="1.47617487218168E-06"
+        izz="3.71711784905801E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_knee_L_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/hip_knee_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hip_knee_L_joint"
+    type="fixed">
+    <origin
+      xyz="-0.0595 -0.64749 1.2859"
+      rpy="0 1.5708 0" />
+    <parent
+      link="hip_L_link" />
+    <child
+      link="hip_knee_L_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="knee_L_Link">
+    <inertial>
+      <origin
+        xyz="0.0175067643334992 0.0156644782702973 -0.0106253989466083"
+        rpy="0 0 0" />
+      <mass
+        value="0.0752024881889392" />
+      <inertia
+        ixx="4.82804513346914E-05"
+        ixy="1.4761748721817E-06"
+        ixz="-4.08188908788569E-06"
+        iyy="3.71711784905724E-05"
+        iyz="5.99352057304371E-06"
+        izz="3.7111105859971E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/knee_L_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/knee_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="knee_L_joint"
+    type="fixed">
+    <origin
+      xyz="1.4259 0.67916 0.079994"
+      rpy="-1.5708 0 -1.5708" />
+    <parent
+      link="hip_knee_L_Link" />
+    <child
+      link="knee_L_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="ankel1_L_Link">
+    <inertial>
+      <origin
+        xyz="0.00693606150041814 0.0323180441093077 0.00816405263448516"
+        rpy="0 0 0" />
+      <mass
+        value="0.0510059832947454" />
+      <inertia
+        ixx="2.15967112426881E-05"
+        ixy="-2.41217955389073E-13"
+        ixz="6.98161188117056E-09"
+        iyy="1.09978044296782E-05"
+        iyz="-7.52985535391342E-07"
+        izz="1.84590028382733E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankel1_L_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankel1_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ankel1_L_joint"
+    type="fixed">
+    <origin
+      xyz="0.017755 -0.018006 0.050014"
+      rpy="3.1416 0.0018788 3.1416" />
+    <parent
+      link="knee_L_Link" />
+    <child
+      link="ankel1_L_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="ankel2_L_Link">
+    <inertial>
+      <origin
+        xyz="1.3406 0.63341 0.5984"
+        rpy="0 0 0" />
+      <mass
+        value="0.050625" />
+      <inertia
+        ixx="1.2461E-05"
+        ixy="-1.6637E-16"
+        ixz="-4.884E-07"
+        iyy="4.7942E-05"
+        iyz="2.5087E-15"
+        izz="5.5332E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankel2_L_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://final humonoid/meshes/ankel2_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ankel2_L_joint"
+    type="fixed">
+    <origin
+      xyz="-1.3344 -0.60491 -0.64048"
+      rpy="0 0 0" />
+    <parent
+      link="ankel1_L_Link" />
+    <child
+      link="ankel2_L_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
