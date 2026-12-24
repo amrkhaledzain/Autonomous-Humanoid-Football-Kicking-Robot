@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="final_humanoid">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.00343922396968 -6.08769902077e-06 -0.0147021041365" rpy="0 0 0" />
+      <mass value="0.154578230480562" />
+      <inertia ixx="0.00014916300748811" ixy="-2.16589920603699E-11" ixz="1.39632254258742E-08" iyy="6.66581988118912E-05" iyz="3.60450613322611E-08" izz="9.7867878346119E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="-1.31672888994 -0.678414881229 -0.889892786741" rpy="-1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/base_link.STL" />
+      </geometry>
+      <material name="material_base_link">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.31672888994 -0.678414881229 -0.889892786741" rpy="-1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="hip_R_Link">
+    <inertial>
+      <origin xyz="0.0125029703029 0.00891996914399 -0.0115953188094" rpy="0 0 0" />
+      <mass value="0.0830140073645717" />
+      <inertia ixx="4.60751951403998E-05" ixy="-5.05406065438376E-09" ixz="-1.08294950056078E-11" iyy="1.58193185221849E-05" iyz="1.44500721451442E-07" izz="3.9529262082639E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_R_Link.STL" />
+      </geometry>
+      <material name="material_hip_R_Link">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="hip_knee_R_Link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0760443060177904" />
+      <inertia ixx="3.74109249181854E-05" ixy="4.06926805085769E-06" ixz="5.88005437634152E-06" iyy="4.85009990268969E-05" iyz="-1.37052617510829E-06" izz="3.73093423377056E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="-1.41580767257 -0.661505482733 -0.151737607927" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_knee_R_Link.STL" />
+      </geometry>
+      <material name="material_hip_knee_R_Link">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.41580767257 -0.661505482733 -0.151737607927" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_knee_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="knee_R_Link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0760443057301077" />
+      <inertia ixx="3.74109248257352E-05" ixy="4.06926803381354E-06" ixz="5.88005433120984E-06" iyy="4.85009989198098E-05" iyz="-1.37052614690178E-06" izz="3.73093423181315E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="-1.41526125071 -0.66150548267 -0.151737607872" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/knee_R_Link.STL" />
+      </geometry>
+      <material name="material_knee_R_Link">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.41526125071 -0.66150548267 -0.151737607872" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/knee_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="ankle1_R_Link">
+    <inertial>
+      <origin xyz="0.00807169848578 0.0319070872719 0.00758824991825" rpy="0 0 0" />
+      <mass value="0.0503134453023548" />
+      <inertia ixx="2.15803839244248E-05" ixy="-1.88811141239222E-13" ixz="-6.98139350002554E-09" iyy="1.09665198441789E-05" iyz="-7.52985441098955E-07" izz="1.84426755180664E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankle1_R_Link.STL" />
+      </geometry>
+      <material name="material_ankle1_R_Link">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankle1_R_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="ankle2_R_link">
+    <inertial>
+      <origin xyz="-0.00880599669414 8.29025736948e-12 -0.024431925036" rpy="0 0 0" />
+      <mass value="0.050624562378844" />
+      <inertia ixx="1.24607921805272E-05" ixy="1.66064605512956E-16" ixz="-4.88400260666752E-07" iyy="4.79417411214517E-05" iyz="-2.50893304829345E-15" izz="5.53316361568865E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankle2_R_link.STL" />
+      </geometry>
+      <material name="material_ankle2_R_link">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankle2_R_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="hip_L_link">
+    <inertial>
+      <origin xyz="0.00769290923113 0.00906089490446 -0.0113315778905" rpy="0 0 0" />
+      <mass value="0.0837065453569623" />
+      <inertia ixx="4.60915224596349E-05" ixy="5.05406065084113E-09" ixz="-1.08294950180415E-11" iyy="1.58506031076845E-05" iyz="1.90130020066527E-07" izz="3.95455894018738E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_L_link.STL" />
+      </geometry>
+      <material name="material_hip_L_link">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_L_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="hip_knee_L_Link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0752024881889397" />
+      <inertia ixx="3.71111058599713E-05" ixy="4.0818890878856E-06" ixz="-5.99352057304388E-06" iyy="4.82804513346994E-05" iyz="1.47617487218168E-06" izz="3.71711784905801E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="-1.35529149121 -0.661543605063 -0.0643295628526" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_knee_L_Link.STL" />
+      </geometry>
+      <material name="material_hip_knee_L_Link">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.35529149121 -0.661543605063 -0.0643295628526" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/hip_knee_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="knee_L_Link">
+    <inertial>
+      <origin xyz="0.0175067643335 0.0156644782703 -0.0106253989466" rpy="0 0 0" />
+      <mass value="0.0752024881889392" />
+      <inertia ixx="4.82804513346914E-05" ixy="1.4761748721817E-06" ixz="-4.08188908788569E-06" iyy="3.71711784905724E-05" iyz="5.99352057304371E-06" izz="3.7111105859971E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/knee_L_Link.STL" />
+      </geometry>
+      <material name="material_knee_L_Link">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/knee_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="ankel1_L_Link">
+    <inertial>
+      <origin xyz="0.00693606150042 0.0323180441093 0.00816405263449" rpy="0 0 0" />
+      <mass value="0.0510059832947454" />
+      <inertia ixx="2.15967112426881E-05" ixy="-2.41217955389073E-13" ixz="6.98161188117056E-09" iyy="1.09978044296782E-05" iyz="-7.52985535391342E-07" izz="1.84590028382733E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankel1_L_Link.STL" />
+      </geometry>
+      <material name="material_ankel1_L_Link">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankel1_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="ankel2_L_Link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.050625" />
+      <inertia ixx="1.2461E-05" ixy="-1.6637E-16" ixz="-4.884E-07" iyy="4.7942E-05" iyz="2.5087E-15" izz="5.5332E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="-1.3406 -0.63341 -0.5984" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankel2_L_Link.STL" />
+      </geometry>
+      <material name="material_ankel2_L_Link">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.3406 -0.63341 -0.5984" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://final_humanoid/meshes/ankel2_L_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="hip_R_joint" type="continuous">
+    <origin xyz="-0.00500294179868 -0.0349999932021 -0.0594152093692" rpy="0 0 -1.57079632679" />
+    <parent link="base_link" />
+    <child link="hip_R_Link" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="hip_knee_R_joint" type="continuous">
+    <origin xyz="0.015237607927 0.0141106860194 -0.0699038958435" rpy="1.57079632679 1.56891756009 1.57079632679" />
+    <parent link="hip_R_Link" />
+    <child link="hip_knee_R_Link" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="knee_R_joint" type="continuous">
+    <origin xyz="0.0594535781432 -6.33579855247e-11 -5.58670054662e-11" rpy="0 0 0" />
+    <parent link="hip_knee_R_Link" />
+    <child link="knee_R_Link" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="ankle1_R_joint" type="continuous">
+    <origin xyz="0.0606557454232 0.0145830593799 -0.0337376078711" rpy="1.57079632679 0 -1.57079632701" />
+    <parent link="knee_R_Link" />
+    <child link="ankle1_R_Link" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="ankle2_R_joint" type="continuous">
+    <origin xyz="0 0.0285 -0.0176500167771" rpy="0 0 3.14159265359" />
+    <parent link="ankle1_R_Link" />
+    <child link="ankle2_R_link" />
+    <axis xyz="1 0 -0.0019" />  
+  </joint>
+  <joint name="hip_L_joint" type="continuous">
+    <origin xyz="-0.00500294179869 0.0550000067979 -0.0594152093692" rpy="0 0 -1.57079632679" />
+    <parent link="base_link" />
+    <child link="hip_L_link" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="hip_knee_L_joint" type="continuous">
+    <origin xyz="0.00482458458859 0.0140536050629 -0.0693917274974" rpy="3.14159265359 1.57079265359 3.14159265359" />
+    <parent link="hip_L_link" />
+    <child link="hip_knee_L_Link" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="knee_L_joint" type="continuous">
+    <origin xyz="0.0706085087892 0.0176163949371 0.0156644371474" rpy="-1.5708 0 -1.5708" />
+    <parent link="hip_knee_L_Link" />
+    <child link="knee_L_Link" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="ankel1_L_joint" type="continuous">
+    <origin xyz="0.017755 -0.018006 0.050014" rpy="-3.14158530718 0.0018788 -3.14158530718" />
+    <parent link="knee_L_Link" />
+    <child link="ankel1_L_Link" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="ankel2_L_joint" type="continuous">
+    <origin xyz="0.0062 0.0285 -0.04208" rpy="0 0 0" />
+    <parent link="ankel1_L_Link" />
+    <child link="ankel2_L_Link" />
+    <axis xyz="1 0 -0.0019" />
+  </joint>
+  <link name="base_footprint" />
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint" />
+    <child link="base_link" />
+  </joint>
+</robot>

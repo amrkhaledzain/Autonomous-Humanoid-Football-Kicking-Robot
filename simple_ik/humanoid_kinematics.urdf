@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<!-- kinematics only (no meshes), copied from your URDF -->
+<robot name="final_humanoid">
+  <link name="base_link"/>
+  <link name="hip_R_Link"/>
+  <link name="hip_knee_R_Link"/>
+  <link name="knee_R_Link"/>
+  <link name="ankle1_R_Link"/>
+  <link name="ankle2_R_link"/>
+  <link name="hip_L_link"/>
+  <link name="hip_knee_L_Link"/>
+  <link name="knee_L_Link"/>
+  <link name="ankel1_L_Link"/>
+  <link name="ankel2_L_Link"/>
+  <joint name="hip_R_joint" type="continuous">
+    <origin xyz="-0.00500294179868 -0.0349999932021 -0.0594152093692" rpy="0 0 -1.57079632679"/>
+    <parent link="base_link"/>
+    <child link="hip_R_Link"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="hip_knee_R_joint" type="continuous">
+    <origin xyz="0.015237607927 0.0141106860194 -0.0699038958435" rpy="1.57079632679 1.56891756009 1.57079632679"/>
+    <parent link="hip_R_Link"/>
+    <child link="hip_knee_R_Link"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+  <joint name="knee_R_joint" type="continuous">
+    <origin xyz="0.0594535781432 -6.33579855247e-11 -5.58670054662e-11" rpy="0 0 0"/>
+    <parent link="hip_knee_R_Link"/>
+    <child link="knee_R_Link"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+  <joint name="ankle1_R_joint" type="continuous">
+    <origin xyz="0.0606557454232 0.0145830593799 -0.0337376078711" rpy="1.57079632679 0 -1.57079632701"/>
+    <parent link="knee_R_Link"/>
+    <child link="ankle1_R_Link"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="ankle2_R_joint" type="continuous">
+    <origin xyz="0 0.0285 -0.0176500167771" rpy="0 0 3.14159265359"/>
+    <parent link="ankle1_R_Link"/>
+    <child link="ankle2_R_link"/>
+    <axis xyz="1 0 -0.0019"/>
+  </joint>
+  <joint name="hip_L_joint" type="continuous">
+    <origin xyz="-0.00500294179869 0.0550000067979 -0.0594152093692" rpy="0 0 -1.57079632679"/>
+    <parent link="base_link"/>
+    <child link="hip_L_link"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="hip_knee_L_joint" type="continuous">
+    <origin xyz="0.00482458458859 0.0140536050629 -0.0693917274974" rpy="3.14159265359 1.57079265359 3.14159265359"/>
+    <parent link="hip_L_link"/>
+    <child link="hip_knee_L_Link"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+  <joint name="knee_L_joint" type="continuous">
+    <origin xyz="0.0706085087892 0.0176163949371 0.0156644371474" rpy="-1.5708 0 -1.5708"/>
+    <parent link="hip_knee_L_Link"/>
+    <child link="knee_L_Link"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="ankel1_L_joint" type="continuous">
+    <origin xyz="0.017755 -0.018006 0.050014" rpy="-3.14158530718 0.0018788 -3.14158530718"/>
+    <parent link="knee_L_Link"/>
+    <child link="ankel1_L_Link"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="ankel2_L_joint" type="continuous">
+    <origin xyz="0.0062 0.0285 -0.04208" rpy="0 0 0"/>
+    <parent link="ankel1_L_Link"/>
+    <child link="ankel2_L_Link"/>
+    <axis xyz="1 0 -0.0019"/>
+  </joint>
+</robot>
